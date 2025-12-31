@@ -1,0 +1,9 @@
+requirement:
+==============================
+
+numpy
+pandas
+tensorflow
+scikit-learn
+imblearn
+nltk
